@@ -89,7 +89,6 @@ Currently the technical lead behind security and access-control software for abo
 
 ## 📫 How to reach me?
 
-- [LinkedIn](https://www.linkedin.com/in/william-douglas-barreto-da-concei%C3%A7%C3%A3o)
 - [Portfolio](https://williamdouglas.vercel.app)
 - Email: **wil_barretto@hotmail.com**
 
